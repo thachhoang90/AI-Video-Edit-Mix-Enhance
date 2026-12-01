@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edit hết Ê-đít</title>
+  <meta name="description" content="Phòng dựng video chạy trên máy bạn. Prompt thiết kế bởi Tuan Vo @ Nghe Cong So. Chia sẻ miễn phí, không được phép bán lại.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='2' y='4' width='20' height='16' rx='4' fill='%2322d3ee'/%3E%3Cpath d='m10 8.5 6 3.5-6 3.5z' fill='%23111'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar" id="topbar"></header>
+    <main class="work">
+      <nav class="lib-tabs" id="lib-tabs"></nav>
+      <section class="lib-panel" id="lib-panel"></section>
+      <section class="preview">
+        <div class="pv-head">
+          <span class="pv-title">Trình phát</span>
+          <div class="seg" id="aspect-seg"></div>
+        </div>
+        <div class="pv-stage" id="pv-stage"><canvas id="pv-canvas"></canvas></div>
+        <div class="pv-ctrl" id="pv-ctrl"></div>
+      </section>
+      <aside class="inspector" id="inspector"></aside>
+    </main>
+    <div class="tl-resizer" id="tl-resizer" title="Kéo để đổi chiều cao timeline"></div>
+    <section class="timeline" id="timeline"></section>
+  </div>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

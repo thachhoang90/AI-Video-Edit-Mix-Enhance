@@ -1,0 +1,9 @@
+.venv/
+models/
+.cache/
+exports/
+media/
+projects/
+__pycache__/
+*.pyc
+.DS_Store
