@@ -1,8 +1,6 @@
-# Edit hết Ê-đít — phòng dựng video chạy trên máy bạn
+# AI-Video-Edit-Mix-Enhance — phòng dựng video chạy trên máy bạn
 
 AI video editing tool by thsky — cắt ghép, thêm chữ, phụ đề, nhạc và xuất video ngay trên máy tính, giao diện tiếng Việt, tông tối giống CapCut, mở bằng trình duyệt.
-
-> Prompt thiết kế bởi Tuan Vo @ Nghe Cong So. Chia sẻ miễn phí, không được phép bán lại.
 
 ## Chạy nhanh
 
