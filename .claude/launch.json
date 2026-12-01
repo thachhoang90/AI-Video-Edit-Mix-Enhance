@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Edit het E-dit (Windows)",
+      "runtimeExecutable": "cmd",
+      "runtimeArgs": ["/c", "start.bat", "--no-open"],
+      "port": 8686
+    },
+    {
+      "name": "Edit het E-dit (macOS-Linux)",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": ["start.sh", "--no-open"],
+      "port": 8686
+    }
+  ]
+}
